@@ -141,11 +141,17 @@ ul{
   color:white;
 }
 
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
 .hero-image{
   margin-top: 20px;
   flex: 1;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
 }
 
 .hero-image img{
