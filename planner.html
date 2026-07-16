@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <title>Chimamanda Solomon | My Student Portfolio</title>
+</head>
+<body>
+  <header>
+     <nav class="navbar">
+       
+       <div class="logo">
+           <h2>Chimamanda<span>.</span></h2>
+       </div>
+
+       <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html" class="active">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+       </ul>
+
+     </nav>
+  </header>
+
+  <main>
+
+    <section class="planner-hero">
+      <h1>Academic Planner</h1>
+
+      <p>
+        Let's stay organized,productive and keep track of our learning journey throughout the semester.
+      </p>
+    </section>
+
+    <section class="planner-stats">
+
+    <div class="stat-card">
+        <h2 id="totalTasks">0</h2>
+        <p>Total Tasks</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 id="completedTasks">0</h2>
+        <p>Completed</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 id="progressPercent">0%</h2>
+        <p>Progress</p>
+    </div>
+
+</section>
+    <section class="planner-workspace">
+
+    <div class="planner-container">
+
+        <h2>Today's Study Tasks</h2>
+
+        <p class="planner-text">
+            Add your study tasks and keep track of your daily progress.
+        </p>
+
+        <div class="planner-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+                onkeydown="if(event.key === 'Enter') addTask()"
+            >
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+        </div>
+
+        <ul id="taskList">
+
+        </ul>
+
+    </div>
+
+</section>
+
+    <section class="progress-section">
+
+    <h2>Your Progress</h2>
+
+    <div class="progress-bar">
+
+        <div id="progressFill"></div>
+
+    </div>
+
+    <p id="progressText">
+        Complete tasks to track your progress.
+    </p>
+
+</section>
+    </section>
+
+    <section class="planner-motivation">
+     
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-message">
+      Thank you for visiting my student portfolio
+    </p>
+
+    <p class="footer-copy">
+      <i class="fa-solid fa-copyright"></i>2026 Chimamanda Solomon. All rights Reserved.
+    </p>
+
+    <p class="footer-tech">
+       Built with HTML • CSS • Javascript
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

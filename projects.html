@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <title>Chimamanda Solomon | My Student Portfolio</title>
+</head>
+  <script src="script.js"></script>
+<body>
+  <header>
+     <nav class="navbar">
+       
+       <div class="logo">
+           <h2>Chimamanda<span>.</span></h2>
+       </div>
+
+       <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+       </ul>
+
+     </nav>
+  </header>
+
+  <main>
+
+    <section class="projects-hero">
+      <p class="section-tag">PROJECTS</p>
+
+      <h1>Interactive Mini Projects</h1>
+
+      <p class="project-intro">
+        These mini projects showcase my understanding of HTML, CSS and Javascript through interactive web applications.
+      </p>
+    </section>
+
+    <section class="calculator-section">
+       <h2>Calculator</h2>
+
+       <p class="project-description">
+        A simple calculator that performs basic arithmetic operations.
+       </p>
+
+       <div class="calculator">
+
+        <input type="number" id="num1" placeholder="Enter first number">
+
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <div class="buttons">
+            <button onclick="selectOperation('+')">+</button>
+
+            <button onclick="selectOperation('-')">-</button>
+
+            <button onclick="selectOperation('*')">x</button>
+
+            <button onclick="selectOperation('/')">÷</button>
+
+            <button onclick="calculate()">=</button>
+
+            <button onclick="clearCalculator()">C</button>
+
+        </div>
+         
+        <h3 id="result">Result:0</h3>
+
+       </div>
+    </section>
+
+    <section class="todo-section">
+       <h2>Academic Planner</h2>
+
+       <p class="project-description">
+        Stay organized by adding, completing and deleting your study tasks.
+       </p>
+
+       <div class="todo-container">
+        <div class="task-stats">
+
+        <p>Total Tasks:
+        <span id="totalTasks">0</span>
+        </p>
+
+        <p>Completed:
+        <span id="completedTasks">0</span>
+        </p>
+
+</div>
+      <div class="task-stats">
+
+    <p>Total Tasks:
+        <span id="totalTasks">0</span>
+    </p>
+
+    <p>Completed:
+        <span id="completedTasks">0</span>
+    </p>
+
+</div>
+
+
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task...."     
+            onkeydown="if(event.key === 'Enter') addTask()"    
+          >
+
+          <button onclick="addTask()" class="add-btn">
+             Add task
+          </button>
+
+          <ul id="taskList">
+
+          </ul>
+       </div>
+    </section>
+
+    <section class="quote-section">
+       <h2>Quote Generator</h2>
+
+       <p class="project-description">
+        Click the button below to display a random quote! 🤭
+       </p>
+
+       <div class="quote-box">
+         <p id="quote">
+           "Succuess is the sum of small efforts, repeated day in and day out."
+         </p>
+
+         <button onclick="newQuote()">
+            New Quote
+         </button>
+       </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-message">
+      Thank you for visiting my student portfolio
+    </p>
+
+    <p class="footer-copy">
+      <i class="fa-solid fa-copyright"></i>2026 Chimamanda Solomon. All rights Reserved.
+    </p>
+
+    <p class="footer-tech">
+       Built with HTML • CSS • Javascript
+    </p>
+  </footer>
+</body>
+</html>
